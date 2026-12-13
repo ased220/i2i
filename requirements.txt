@@ -1,0 +1,5 @@
+numpy==2.3.5
+duckdb==2.0.1
+lightgbm==4.7.0
+narwhals==2.31.0
+scipy==1.18.1

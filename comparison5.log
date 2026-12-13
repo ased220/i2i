@@ -1,0 +1,32 @@
+fit lambdarank None 1462807 11818 Sun Dec 13 23:29:38 2026
+fit lambdarank 0 1012699 5605 Sun Dec 13 23:29:53 2026
+fit lambdarank 1 450108 6213 Sun Dec 13 23:30:03 2026
+fit binary None 1462807 11818 Sun Dec 13 23:30:08 2026
+fit binary 0 1012699 5605 Sun Dec 13 23:30:21 2026
+fit binary 1 450108 6213 Sun Dec 13 23:30:29 2026
+fit rank_xendcg None 1462807 11818 Sun Dec 13 23:30:34 2026
+fold 2 7336 targets 11442 recall 0.5396637051077154
+eval 2 archive ndcg 0.2289619 known 0.1782976 new 0.0506643 top_seen 0.8187 CI [0. 0.]
+eval 2 retrieval ndcg 0.2012685 known 0.1655286 new 0.03574 top_seen 0.80044 CI [-0.03116881 -0.02414994]
+eval 2 slots ndcg 0.2275921 known 0.1776262 new 0.0499659 top_seen 0.8187 CI [-0.00336789  0.00056639]
+eval 2 slots_blend ndcg 0.2305618 known 0.1794403 new 0.0511215 top_seen 0.8187 CI [0.00022026 0.00295457]
+eval 2 binary ndcg 0.2250876 known 0.1764261 new 0.0486615 top_seen 0.83179 CI [-0.00601966 -0.00156549]
+eval 2 split_binary ndcg 0.2259229 known 0.1777667 new 0.0481563 top_seen 0.82961 CI [-0.0054529  -0.00061104]
+eval 2 split_binary_blend ndcg 0.2274982 known 0.1785443 new 0.0489539 top_seen 0.83465 CI [-0.0036808   0.00073896]
+eval 2 rank_xendcg ndcg 0.2244365 known 0.1788999 new 0.0455366 top_seen 0.83983 CI [-0.00674913 -0.00236934]
+fold 1 7458 targets 11669 recall 0.5410159843842044
+fit lambdarank None 2196393 17514 Sun Dec 13 23:38:22 2026
+eval 1 archive ndcg 0.2294323 known 0.1814446 new 0.0479877 top_seen 0.82019 CI [0. 0.]
+eval 1 retrieval ndcg 0.2015994 known 0.1665656 new 0.0350338 top_seen 0.80746 CI [-0.03135243 -0.02415345]
+fit lambdarank 0 1514418 8252 Sun Dec 13 23:38:47 2026
+fit lambdarank 1 681975 9262 Sun Dec 13 23:39:03 2026
+eval 1 slots ndcg 0.2308776 known 0.1821292 new 0.0487484 top_seen 0.82019 CI [-0.00026656  0.00341726]
+eval 1 slots_blend ndcg 0.2311194 known 0.1820995 new 0.0490199 top_seen 0.82019 CI [0.00052328 0.00292846]
+fit binary None 2196393 17514 Sun Dec 13 23:39:14 2026
+eval 1 binary ndcg 0.2260425 known 0.180755 new 0.0452875 top_seen 0.83025 CI [-0.00575294 -0.00088263]
+fit binary 0 1514418 8252 Sun Dec 13 23:39:40 2026
+fit binary 1 681975 9262 Sun Dec 13 23:39:55 2026
+eval 1 split_binary ndcg 0.2277109 known 0.181278 new 0.0464329 top_seen 0.82515 CI [-0.0040693   0.00055034]
+eval 1 split_binary_blend ndcg 0.2297054 known 0.1831893 new 0.0465161 top_seen 0.83253 CI [-0.00186942  0.00241873]
+fit rank_xendcg None 2196393 17514 Sun Dec 13 23:40:04 2026
+eval 1 rank_xendcg ndcg 0.2254812 known 0.1812175 new 0.0442637 top_seen 0.84031 CI [-0.00592646 -0.00180593]

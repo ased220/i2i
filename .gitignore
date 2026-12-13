@@ -1,0 +1,6 @@
+cache/
+data/
+.venv/
+__pycache__/
+*.zip
+split_result/*/answer.csv

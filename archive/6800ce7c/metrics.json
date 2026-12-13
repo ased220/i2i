@@ -1,0 +1,39 @@
+{
+  "retrieval": {
+    "queries": 535408,
+    "positive_queries": 7458,
+    "ndcg10": 0.20159940411901814,
+    "recall100": 0.5410159843842044,
+    "ndcg10_all": 0.0028081918012424867,
+    "recall100_all": 0.0075361167773686545,
+    "any_hit100": 0.6037811745776348
+  },
+  "ranker": {
+    "queries": 535408,
+    "positive_queries": 7458,
+    "ndcg10": 0.22978793249841764,
+    "recall100": 0.5410159843842044,
+    "ndcg10_all": 0.0032008457112579543,
+    "recall100_all": 0.0075361167773686545,
+    "any_hit100": 0.6037811745776348
+  },
+  "diagnostics": {
+    "relevant_pairs": 11669,
+    "retrieved_pairs": 5744,
+    "retrieved_with_prior_interaction": 3186,
+    "by_profile_size": {
+      "1": {
+        "positive_queries": 370,
+        "recall100": 0.48563063063063067
+      },
+      "2-9": {
+        "positive_queries": 1884,
+        "recall100": 0.6204254786261155
+      },
+      "10+": {
+        "positive_queries": 5204,
+        "recall100": 0.5162052798755691
+      }
+    }
+  }
+}
